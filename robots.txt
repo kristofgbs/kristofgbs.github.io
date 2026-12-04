@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kristofgbs.github.io/sitemap.xml
+
+# llms.txt: https://kristofgbs.github.io/llms.txt

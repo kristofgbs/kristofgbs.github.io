@@ -1,0 +1,24 @@
+# Keltes
+
+> Keltes is a Belgian AI compliance technology company. It turns the EU Anti-Money Laundering Regulation
+> (Regulation (EU) 2024/1624) into fixed rules, each quoted from the text, and reviews a firm's AML policy
+> against them.
+
+## The company
+
+- [Keltes](https://keltes.com/): the site, in fourteen languages.
+- [About Keltes](https://keltes.com/about/): the company, where it is based, what it publishes and how a release is made.
+- [AML compliance in each Member State](https://keltes.com/countries/): 27 pages, each with the types of firm,
+  the official supervisor and the national texts Keltes holds.
+
+## Public reference, free to read and cite
+
+- [The AMLR and the national law of the 27 Member States](https://kristofgbs.github.io/eu-aml-supervisors/):
+  the supervisors, 90 articles of the AMLR, the 57 definitions of Article 2, AMLD6's 80 articles, AMLA's
+  instruments and Annexes IV and V, each with official links.
+- [Can AI answer the AMLR?](https://kristofgbs.github.io/amlr-ai-benchmark/): three general models answered 20
+  AMLR questions from memory on 21 November 2026; the best got 4 of 20 fully right.
+- [AI compliance in AML](https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html): what that result
+  means for a firm that uses AI in its AML work.
+
+Not legal advice. Quotations from the regulation are from its official text; a summary never replaces it.
