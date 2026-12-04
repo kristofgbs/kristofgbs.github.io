@@ -10,6 +10,8 @@
 - [About Keltes](https://keltes.com/about/): the company, where it is based, what it publishes and how a release is made.
 - [AML compliance in each Member State](https://keltes.com/countries/): 27 pages, each with the types of firm,
   the official supervisor and the national texts Keltes holds.
+- [The full site as one file](https://keltes.com/llms-full.txt): the core pages, each under its address.
+- [The company as JSON](https://keltes.com/company.json): the legal name, the enterprise number, the address and the regulation.
 
 ## Public reference, free to read and cite
 
